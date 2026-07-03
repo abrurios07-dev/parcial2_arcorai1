@@ -1,0 +1,20 @@
+[15336:5824:0703/165323.698:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[15336:7812:0703/165323.739:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[15336:5824:0703/165323.767:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[4508:1916:0703/165326.894:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-0C4A0370EF1B3705C72736D82C20FCA5 will be ignored
+[6332:9288:0703/165327.171:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6332:7860:0703/165327.189:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6332:7860:0703/165327.189:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[6332:7860:0703/165327.190:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[15336:7648:0703/165327.384:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
+[15336:5824:0703/165327.775:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[15336:5824:0703/165327.775:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[15336:5824:0703/165327.775:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[15336:5824:0703/165327.775:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[15336:7648:0703/165327.779:WARNING:browser_info.cc(345)] Returning a speculative frame for [8,9]
+[2548:8032:0703/165327.867:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[2548:9608:0703/165327.899:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[2548:9608:0703/165327.899:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[2548:9608:0703/165327.899:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[2548:8032:0703/165328.767:WARNING:codec.cc(525)] Explicitly added H264 constrained baseline to list of supported formats.
+[15336:5824:0703/170234.880:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
